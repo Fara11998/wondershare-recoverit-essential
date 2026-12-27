@@ -63,3 +63,4 @@ Recover to a different drive from day one. It sounds like common sense, but the 
 Wondershare Recoverit is a trademark of Wondershare Technology. This page covers the Essential edition on Windows 10 and 11; available recovery options and scan behavior may differ by release.
 
 <!-- m:ff0a96aa82 -->
+
